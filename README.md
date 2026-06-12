@@ -58,7 +58,7 @@ west build -p always -b nucleo_g0b1re -d build\nucleo_g0b1re_hello_world `
 ## 기본 빌드
 
 ```powershell
-cd C:\Users\kangc\zephyrproject
+cd C:\Users\[user name]\zephyrproject
 west build -p always -b nucleo_g0b1re -d build\nucleo_g0b1re_hello_world `
   apps\nucleo_g0b1re_hello_world
 ```
