@@ -1,0 +1,25 @@
+/ {
+	chosen {
+		zephyr,code-partition = &bank1_app_partition;
+	};
+};
+
+&flash0 {
+	/delete-node/ partitions;
+
+	partitions {
+		compatible = "fixed-partitions";
+		#address-cells = <1>;
+		#size-cells = <1>;
+
+		bank1_app_partition: partition@0 {
+			label = "bank1-app";
+			reg = <0x00000000 DT_SIZE_K(256)>;
+		};
+
+		bank2_app_partition: partition@40000 {
+			label = "bank2-app";
+			reg = <0x00040000 DT_SIZE_K(256)>;
+		};
+	};
+};

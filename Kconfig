@@ -1,0 +1,15 @@
+menu "Nucleo-G0B1RE dual-bank hello world"
+
+config APP_STM32_DUAL_BANK
+	bool "Enable STM32 dual-bank setup"
+	default y
+	select USE_STM32_HAL_FLASH
+	select USE_STM32_HAL_FLASH_EX
+
+config APP_VERSION_STRING
+	string "Application version"
+	default "1.2.0"
+
+endmenu
+
+source "Kconfig.zephyr"

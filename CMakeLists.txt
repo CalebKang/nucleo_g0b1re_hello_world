@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 3.20.0)
+
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(nucleo_g0b1re_hello_world)
+
+target_sources(app PRIVATE
+	src/main.c
+	src/stm32_uart_updater.c
+)
