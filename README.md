@@ -95,7 +95,7 @@ Verify와 `Run after programming`을 동시에 활성화하면 Verify 완료 직
 
 ```powershell
 $programmer = "C:\Program Files\STMicroelectronics\STM32Cube\STM32CubeProgrammer\bin\STM32_Programmer_CLI.exe"
-$firmware = "C:\Users\kangc\zephyrproject\build\nucleo_g0b1re_hello_world\zephyr\zephyr.bin"
+$firmware = "C:\Users\[user name]\zephyrproject\build\nucleo_g0b1re_hello_world\zephyr\zephyr.bin"
 $port = "COM5"
 ```
 
